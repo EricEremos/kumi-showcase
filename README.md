@@ -6,7 +6,7 @@
 
 <p align="center"><a href="assets/kumi-film-20261203.mp4"><img src="assets/kumi-teaser-20261203.gif" width="100%" alt="Six seconds of the film: Kumi's home, a tap on Start reading, and the reader opening on Galatians 4."></a></p>
 
-**쿠미** comes from *Talitha koum*, "little girl, get up" (Mark 5:41): rising again through the Word and going out into the day.
+**쿠미** comes from *Talitha koumi*, "little girl, get up" (Mark 5:41): rising again through the Word and going out into the day.
 
 ## One short passage
 
