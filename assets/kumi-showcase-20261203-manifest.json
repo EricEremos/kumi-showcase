@@ -1,0 +1,38 @@
+{
+ "edition": "20261203 showcase",
+ "source_pictures": "Kumi web at kumi-web-ko cd12e94 (2 Dec 2026), public production build (World English Bible; passed check-public-build) served locally with no backend",
+ "files": {
+  "kumi-feature-1-20261203.png": {
+   "bytes": 408451,
+   "sha256": "7dedcb1e7f8389e510ade42df557bd48478646ca6152ad7f3b18c2465b946ad7"
+  },
+  "kumi-feature-2-20261203.png": {
+   "bytes": 329237,
+   "sha256": "349f7b293136915f1eef2158790748177d0b153ce5734c93ed109c76b871e11f"
+  },
+  "kumi-feature-3-20261203.png": {
+   "bytes": 359585,
+   "sha256": "b5291ed39def771afc8632e422f85468ae1e17e86220c8d22e08405c767d60c6"
+  },
+  "kumi-film-20261203-9x16.mp4": {
+   "bytes": 11576983,
+   "sha256": "d01ae76b2fe27c97e91ad62b832f281a68b950bd374b7c4c2efb29756ac7812b"
+  },
+  "kumi-film-20261203.mp4": {
+   "bytes": 10596387,
+   "sha256": "36996b0c4772588afe648f7de4540915dc3f22c56add53d8a4852d9994cf5a27"
+  },
+  "kumi-hero-20261203.png": {
+   "bytes": 187754,
+   "sha256": "e9026b35165ae5e95df1b16e989bfa0759f754283960efd7e29c2f3f9a860399"
+  },
+  "kumi-poster-20261203.png": {
+   "bytes": 301490,
+   "sha256": "f94598bdd419d7769d6e4267eb74a75b8f138085ee239ee5cddcbb33e392bcb6"
+  },
+  "kumi-teaser-20261203.gif": {
+   "bytes": 2826299,
+   "sha256": "adaab86d9cacdc779c2230ed38804a408dd9e91277092b0c76b294cba4a0f123"
+  }
+ }
+}
