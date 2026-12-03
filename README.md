@@ -2,7 +2,7 @@
 
 <p align="center"><b>A quiet-time app with a lion cub for company.<br>Read one short passage, write what you carry, choose one small thing for the day, and rest.</b></p>
 
-<p align="center"><a href="assets/kumi-film-20261203.mp4">▶ Watch the 23-second film</a> · <a href="assets/kumi-film-20261203-9x16.mp4">Vertical cut</a> · <a href="assets/kumi-poster-20261203.png">Poster</a> · <a href="#development-status">Development status</a></p>
+<p align="center"><a href="assets/kumi-film-20261203.mp4">▶ Watch the 23-second film</a> · <a href="assets/kumi-film-20261203-9x16.mp4">Vertical cut</a> · <a href="assets/kumi-poster-20261203.png">Poster</a> · <a href="#availability">Availability</a></p>
 
 <p align="center"><a href="assets/kumi-film-20261203.mp4"><img src="assets/kumi-teaser-20261203.gif" width="100%" alt="Six seconds of the film: Kumi's home, a tap on Start reading, and the reader opening on Galatians 4."></a></p>
 
@@ -26,14 +26,14 @@ After the passage, choose one small response to carry, and keep what it stirred 
 
 A small, invite-only circle shares reflections and prays for one another. When you need a smile, visit the lion cub; its place changes with the season.
 
-## Development status
+## Availability
 
-Kumi is in development for phones; there is no public download yet. The source code is private.
+Kumi is in development for phones; there is no public download yet.
 
 <details>
 <summary>About the film and the pictures</summary>
 
-Every screen on this page is Kumi's own interface from its newest code (2 December 2026), built as the public edition and run on this Mac with no backend. The public edition reads from the World English Bible (public domain); the build passed the project's own check that no Korean Scripture text is included. The circle members and their reflection are the app's own sample content. The film adds the paper ground, the type, a phone frame, a cursor and orange rings; its sound is synthesized for this film. Rendered 3 December 2026.
+Every screen on this page is Kumi's own interface from its newest version (2 December 2026). This edition reads from the World English Bible (public domain). The circle members and their reflection are the app's own sample content. The film adds the paper ground, the type, a phone frame, a cursor and orange rings; its sound is synthesized for this film. Rendered 3 December 2026.
 
 </details>
 
