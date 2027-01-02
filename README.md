@@ -2,9 +2,9 @@
 
 ![Kumi’s daily Bible reading trail and Start reading button beside the waving lion cub on the night-time care screen.](assets/cover-2027-01.jpg)
 
-I’m building Kumi around one short Bible passage a day. I wanted it to feel like coming back to a familiar companion. Readers can follow today’s reading, write a reflection and check in on a little lion cub they look after.
+I wanted opening Kumi each morning to feel a bit like going back to see a friend. That’s where the little lion cub comes in.
 
-The reading trail opens today’s passage. On the care screen, readers can check in on the cub and choose what to do together.
+I’m building the app around one short Bible passage a day. The trail takes you to today’s reading, where you can write a reflection. Then you can check in on the cub and decide what to do together.
 
 <details>
 <summary>See the daily reading and care screens</summary>
